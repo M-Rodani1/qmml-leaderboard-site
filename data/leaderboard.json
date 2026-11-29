@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated_at": "2026-11-29T01:31:47Z",
+  "updated_at": "2026-11-29T09:28:26Z",
   "competitions": [
     {
       "slug": "playground-series-s6e10",
@@ -1262,15 +1262,15 @@
       "metric": "ROC AUC",
       "higher_is_better": true,
       "deadline": "2026-11-30T23:59:00Z",
-      "total_teams": 3511,
+      "total_teams": 3539,
       "entries": [
         {
           "member": "MoRo",
           "team": "Qmml-MoRo",
-          "kaggle_rank": 875,
+          "kaggle_rank": 893,
           "score": 0.95275,
           "last_submission": "2026-11-17",
-          "rank_change": -5,
+          "rank_change": -23,
           "history": [
             [
               "2026-11-15",
@@ -1345,17 +1345,17 @@
             [
               "2026-11-29",
               0.95275,
-              875
+              893
             ]
           ]
         },
         {
           "member": "Tempname",
           "team": "QMML-tempname",
-          "kaggle_rank": 2356,
+          "kaggle_rank": 2380,
           "score": 0.94704,
           "last_submission": "2026-11-12",
-          "rank_change": -20,
+          "rank_change": -44,
           "history": [
             [
               "2026-11-12",
@@ -1445,17 +1445,17 @@
             [
               "2026-11-29",
               0.94704,
-              2356
+              2380
             ]
           ]
         },
         {
           "member": "B",
           "team": "QMML-b",
-          "kaggle_rank": 2812,
+          "kaggle_rank": 2835,
           "score": 0.94603,
           "last_submission": "2026-11-12",
-          "rank_change": -23,
+          "rank_change": -46,
           "history": [
             [
               "2026-11-12",
@@ -1545,17 +1545,17 @@
             [
               "2026-11-29",
               0.94603,
-              2812
+              2835
             ]
           ]
         },
         {
           "member": "WOY",
           "team": "QMML - WOY",
-          "kaggle_rank": 2813,
+          "kaggle_rank": 2836,
           "score": 0.94603,
           "last_submission": "2026-11-12",
-          "rank_change": -23,
+          "rank_change": -46,
           "history": [
             [
               "2026-11-12",
@@ -1645,17 +1645,17 @@
             [
               "2026-11-29",
               0.94603,
-              2813
+              2836
             ]
           ]
         },
         {
           "member": "Bayes",
           "team": "QMML-Bayes",
-          "kaggle_rank": 3144,
+          "kaggle_rank": 3168,
           "score": 0.94407,
           "last_submission": "2026-11-22",
-          "rank_change": -22,
+          "rank_change": -46,
           "history": [
             [
               "2026-11-12",
@@ -1745,7 +1745,7 @@
             [
               "2026-11-29",
               0.94407,
-              3144
+              3168
             ]
           ]
         }
