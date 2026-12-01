@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated_at": "2026-11-30T22:00:15Z",
+  "updated_at": "2026-12-01T10:54:37Z",
   "competitions": [
     {
       "slug": "playground-series-s6e10",
@@ -1262,15 +1262,15 @@
       "metric": "ROC AUC",
       "higher_is_better": true,
       "deadline": "2026-11-30T23:59:00Z",
-      "total_teams": 3767,
+      "total_teams": 3769,
       "entries": [
         {
           "member": "MoRo",
           "team": "Qmml-MoRo",
-          "kaggle_rank": 997,
-          "score": 0.95275,
+          "kaggle_rank": 143,
+          "score": 0.94949,
           "last_submission": "2026-11-17",
-          "rank_change": -83,
+          "rank_change": 854,
           "history": [
             [
               "2026-11-15",
@@ -1351,16 +1351,21 @@
               "2026-11-30",
               0.95275,
               997
+            ],
+            [
+              "2026-12-01",
+              0.94949,
+              143
             ]
           ]
         },
         {
           "member": "Tempname",
           "team": "QMML-tempname",
-          "kaggle_rank": 2553,
-          "score": 0.94704,
+          "kaggle_rank": 2511,
+          "score": 0.94349,
           "last_submission": "2026-11-12",
-          "rank_change": -131,
+          "rank_change": 42,
           "history": [
             [
               "2026-11-12",
@@ -1456,16 +1461,21 @@
               "2026-11-30",
               0.94704,
               2553
+            ],
+            [
+              "2026-12-01",
+              0.94349,
+              2511
             ]
           ]
         },
         {
           "member": "B",
           "team": "QMML-b",
-          "kaggle_rank": 3028,
-          "score": 0.94603,
+          "kaggle_rank": 2974,
+          "score": 0.94245,
           "last_submission": "2026-11-12",
-          "rank_change": -148,
+          "rank_change": 54,
           "history": [
             [
               "2026-11-12",
@@ -1561,16 +1571,21 @@
               "2026-11-30",
               0.94603,
               3028
+            ],
+            [
+              "2026-12-01",
+              0.94245,
+              2974
             ]
           ]
         },
         {
           "member": "WOY",
           "team": "QMML - WOY",
-          "kaggle_rank": 3029,
-          "score": 0.94603,
+          "kaggle_rank": 2975,
+          "score": 0.94245,
           "last_submission": "2026-11-12",
-          "rank_change": -148,
+          "rank_change": 54,
           "history": [
             [
               "2026-11-12",
@@ -1666,16 +1681,21 @@
               "2026-11-30",
               0.94603,
               3029
+            ],
+            [
+              "2026-12-01",
+              0.94245,
+              2975
             ]
           ]
         },
         {
           "member": "Bayes",
           "team": "QMML-Bayes",
-          "kaggle_rank": 3366,
-          "score": 0.94407,
+          "kaggle_rank": 3050,
+          "score": 0.94223,
           "last_submission": "2026-11-22",
-          "rank_change": -155,
+          "rank_change": 316,
           "history": [
             [
               "2026-11-12",
@@ -1771,13 +1791,30 @@
               "2026-11-30",
               0.94407,
               3366
+            ],
+            [
+              "2026-12-01",
+              0.94223,
+              3050
             ]
           ]
         }
       ],
+      "status": "closed",
+      "leaderboard": "private",
+      "movement_since": "2026-11-30"
+    },
+    {
+      "slug": "playground-series-s6e12",
+      "title": "Predicting Employee Attrition",
+      "metric": "ROC AUC",
+      "higher_is_better": true,
+      "deadline": "2026-12-31T23:59:00Z",
+      "total_teams": 119,
+      "entries": [],
       "status": "open",
       "leaderboard": "public",
-      "movement_since": "2026-11-29"
+      "movement_since": null
     }
   ]
 }
