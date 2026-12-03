@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated_at": "2026-12-02T08:31:06Z",
+  "updated_at": "2026-12-03T10:41:01Z",
   "competitions": [
     {
       "slug": "playground-series-s6e10",
@@ -1361,6 +1361,11 @@
               "2026-12-02",
               0.94949,
               143
+            ],
+            [
+              "2026-12-03",
+              0.94949,
+              143
             ]
           ]
         },
@@ -1474,6 +1479,11 @@
             ],
             [
               "2026-12-02",
+              0.94349,
+              2511
+            ],
+            [
+              "2026-12-03",
               0.94349,
               2511
             ]
@@ -1591,6 +1601,11 @@
               "2026-12-02",
               0.94245,
               2974
+            ],
+            [
+              "2026-12-03",
+              0.94245,
+              2974
             ]
           ]
         },
@@ -1704,6 +1719,11 @@
             ],
             [
               "2026-12-02",
+              0.94245,
+              2975
+            ],
+            [
+              "2026-12-03",
               0.94245,
               2975
             ]
@@ -1821,13 +1841,19 @@
               "2026-12-02",
               0.94223,
               3050
+            ],
+            [
+              "2026-12-03",
+              0.94223,
+              3050
             ]
           ]
         }
       ],
-      "status": "closed",
+      "status": "final",
       "leaderboard": "private",
-      "movement_since": "2026-12-01"
+      "movement_since": "2026-12-02",
+      "finalized_at": "2026-12-03T10:41:01Z"
     },
     {
       "slug": "playground-series-s6e12",
@@ -1835,27 +1861,32 @@
       "metric": "ROC AUC",
       "higher_is_better": true,
       "deadline": "2026-12-31T23:59:00Z",
-      "total_teams": 314,
+      "total_teams": 492,
       "entries": [
         {
           "member": "Mohamed rodani",
           "team": "Qmml-Mohamed rodani",
-          "kaggle_rank": 118,
-          "score": 0.83808,
-          "last_submission": "2026-12-01",
-          "new": true,
+          "kaggle_rank": 174,
+          "score": 0.83816,
+          "last_submission": "2026-12-02",
+          "rank_change": -56,
           "history": [
             [
               "2026-12-02",
               0.83808,
               118
+            ],
+            [
+              "2026-12-03",
+              0.83816,
+              174
             ]
           ]
         }
       ],
       "status": "open",
       "leaderboard": "public",
-      "movement_since": "2026-12-01"
+      "movement_since": "2026-12-02"
     }
   ]
 }
