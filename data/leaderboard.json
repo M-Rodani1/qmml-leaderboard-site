@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated_at": "2026-12-19T21:43:39Z",
+  "updated_at": "2026-12-20T00:06:23Z",
   "competitions": [
     {
       "slug": "playground-series-s6e10",
@@ -1861,7 +1861,7 @@
       "metric": "ROC AUC",
       "higher_is_better": true,
       "deadline": "2026-12-31T23:59:00Z",
-      "total_teams": 2266,
+      "total_teams": 2270,
       "entries": [
         {
           "member": "YFS",
@@ -1869,7 +1869,7 @@
           "kaggle_rank": 239,
           "score": 0.83903,
           "last_submission": "2026-12-13",
-          "rank_change": -13,
+          "rank_change": 0,
           "history": [
             [
               "2026-12-11",
@@ -1915,6 +1915,11 @@
               "2026-12-19",
               0.83903,
               239
+            ],
+            [
+              "2026-12-20",
+              0.83903,
+              239
             ]
           ]
         },
@@ -1924,7 +1929,7 @@
           "kaggle_rank": 496,
           "score": 0.83885,
           "last_submission": "2026-12-18",
-          "rank_change": -18,
+          "rank_change": 0,
           "history": [
             [
               "2026-12-02",
@@ -2015,13 +2020,18 @@
               "2026-12-19",
               0.83885,
               496
+            ],
+            [
+              "2026-12-20",
+              0.83885,
+              496
             ]
           ]
         }
       ],
       "status": "open",
       "leaderboard": "public",
-      "movement_since": "2026-12-18"
+      "movement_since": "2026-12-19"
     }
   ]
 }
