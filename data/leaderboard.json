@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated_at": "2026-12-29T19:12:20Z",
+  "updated_at": "2026-12-30T00:43:19Z",
   "competitions": [
     {
       "slug": "playground-series-s6e10",
@@ -1861,15 +1861,15 @@
       "metric": "ROC AUC",
       "higher_is_better": true,
       "deadline": "2026-12-31T23:59:00Z",
-      "total_teams": 3283,
+      "total_teams": 3300,
       "entries": [
         {
           "member": "YFS",
           "team": "QMML - YFS",
-          "kaggle_rank": 479,
+          "kaggle_rank": 480,
           "score": 0.83903,
           "last_submission": "2026-12-13",
-          "rank_change": -29,
+          "rank_change": -1,
           "history": [
             [
               "2026-12-11",
@@ -1965,16 +1965,21 @@
               "2026-12-29",
               0.83903,
               479
+            ],
+            [
+              "2026-12-30",
+              0.83903,
+              480
             ]
           ]
         },
         {
           "member": "Mohamed rodani",
           "team": "Qmml-Mohamed rodani",
-          "kaggle_rank": 675,
+          "kaggle_rank": 680,
           "score": 0.83891,
           "last_submission": "2026-12-25",
-          "rank_change": -39,
+          "rank_change": -5,
           "history": [
             [
               "2026-12-02",
@@ -2115,13 +2120,18 @@
               "2026-12-29",
               0.83891,
               675
+            ],
+            [
+              "2026-12-30",
+              0.83891,
+              680
             ]
           ]
         }
       ],
       "status": "open",
       "leaderboard": "public",
-      "movement_since": "2026-12-28"
+      "movement_since": "2026-12-29"
     }
   ]
 }
