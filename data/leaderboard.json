@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated_at": "2027-01-01T19:29:57Z",
+  "updated_at": "2027-01-02T00:54:34Z",
   "competitions": [
     {
       "slug": "playground-series-s6e10",
@@ -1869,13 +1869,8 @@
           "kaggle_rank": 139,
           "score": 0.83893,
           "last_submission": "2026-12-30",
-          "rank_change": 629,
+          "rank_change": 0,
           "history": [
-            [
-              "2026-12-02",
-              0.83808,
-              118
-            ],
             [
               "2026-12-03",
               0.83816,
@@ -2025,6 +2020,11 @@
               "2027-01-01",
               0.83893,
               139
+            ],
+            [
+              "2027-01-02",
+              0.83893,
+              139
             ]
           ]
         },
@@ -2034,7 +2034,7 @@
           "kaggle_rank": 721,
           "score": 0.83875,
           "last_submission": "2026-12-13",
-          "rank_change": -160,
+          "rank_change": 0,
           "history": [
             [
               "2026-12-11",
@@ -2145,13 +2145,18 @@
               "2027-01-01",
               0.83875,
               721
+            ],
+            [
+              "2027-01-02",
+              0.83875,
+              721
             ]
           ]
         }
       ],
       "status": "closed",
       "leaderboard": "private",
-      "movement_since": "2026-12-31"
+      "movement_since": "2027-01-01"
     }
   ]
 }
